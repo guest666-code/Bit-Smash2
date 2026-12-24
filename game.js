@@ -4,7 +4,7 @@
 
   const CANVAS_W = 480;
   const CANVAS_H = 320;
-  const STORAGE_KEY = "bit_smash_v43_save";
+  const STORAGE_KEY = "bit_smash_v02_save";
   const MAX_UPGRADE_LEVEL = 5;
 
   const DIFFICULTIES = {
