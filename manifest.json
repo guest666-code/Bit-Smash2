@@ -1,5 +1,5 @@
 {
-  "name": "Bit Smash v4.3",
+  "name": "Bit Smash v0.2beta",
   "short_name": "Bit Smash",
   "description": "Cyberpunk arcade brick-breaker PWA with 30 upgrades, daily quests, difficulty presets, and Firebase Top-5 leaderboard.",
   "start_url": "./index.html",
