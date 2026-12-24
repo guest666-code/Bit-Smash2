@@ -1,4 +1,4 @@
-# 💜 BIT SMASH v4.3 🎮⚡
+# 💜 BIT SMASH v0.2beta 🎮⚡
 
 > **Cyberpunk Arcade Brick-Breaker PWA** — 30 seviyeli güçlendirme sistemi, günlük görevler, zorluk seçici, CRT tarama çizgileri ve **Firebase Firestore** bulut entegrasyonu ile tarayıcıda çalışan bağımsız arcade oyunu.
 
