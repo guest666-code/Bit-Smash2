@@ -1,5 +1,5 @@
 // Bit Smash v4.3 - Service Worker (Offline Cache + Safe Network Fallback)
-const CACHE_NAME = "bit-smash-v4.3";
+const CACHE_NAME = "bit-smash-v0.2beta";
 
 const CORE_ASSETS = [
   "./",
