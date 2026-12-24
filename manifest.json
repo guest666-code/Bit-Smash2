@@ -1,0 +1,21 @@
+{
+  "name": "Bit Smash v4.3",
+  "short_name": "Bit Smash",
+  "description": "Cyberpunk arcade brick-breaker PWA with 30 upgrades, daily quests, difficulty presets, and Firebase Top-5 leaderboard.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0d0116",
+  "theme_color": "#0d0116",
+  "lang": "tr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
